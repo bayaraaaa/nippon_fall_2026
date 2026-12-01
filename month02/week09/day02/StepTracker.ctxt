@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 01 14:48:01 ULAT 2026
+comment0.target=StepTracker
+comment0.text=\n Write a description of class StepTracker here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.target=StepTracker()
+comment2.params=dayIndex steps
+comment2.target=boolean recordSteps(int, int)
+comment3.target=int getTotalSteps()
+numComments=4

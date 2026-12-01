@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Dec 01 17:46:56 ULAT 2026
+comment0.target=DiceStats
+comment0.text=\n Write a description of class DiceStats here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.target=DiceStats()
+comment2.params=faceValue
+comment2.target=void recordRoll(int)
+comment3.params=faceValue
+comment3.target=int getCountForFace(int)
+comment4.target=int getTotalRolls()
+numComments=5

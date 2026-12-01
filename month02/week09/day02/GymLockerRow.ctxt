@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Dec 01 15:42:07 ULAT 2026
+comment0.target=GymLockerRow
+comment0.text=\n Write a description of class GymLockerRow here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=lockerCount
+comment1.target=GymLockerRow(int)
+comment2.params=index memberName
+comment2.target=boolean assignLocker(int, java.lang.String)
+comment3.target=int countOccupied()
+numComments=4

@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Dec 01 16:45:50 ULAT 2026
+comment0.target=OrderReceipt
+comment0.text=\n Write a description of class OrderReceipt here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.target=OrderReceipt()
+comment2.params=item
+comment2.target=void addItem(OrderItem)
+comment3.params=tragetCategory
+comment3.target=double getCategoryTotal(java.lang.String)
+numComments=4

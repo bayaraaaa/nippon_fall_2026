@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Dec 01 18:02:00 ULAT 2026
+comment0.target=CinemaRow
+comment0.text=\n Write a description of class CinemaRow here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=totalSeats
+comment1.target=CinemaRow(int)
+comment2.params=seatIndex
+comment2.target=boolean bookSeat(int)
+comment3.target=int countFreeSeats()
+numComments=4

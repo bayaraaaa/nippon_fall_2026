@@ -1,0 +1,6 @@
+#BlueJ class context
+#Tue Dec 01 16:48:54 ULAT 2026
+comment0.target=OrderReceiptTest
+comment0.text=\n The test class OrderReceiptTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testCategoryTotalUsesEquals()
+numComments=2

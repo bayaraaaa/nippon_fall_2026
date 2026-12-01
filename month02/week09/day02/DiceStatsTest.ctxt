@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 01 17:46:56 ULAT 2026
+comment0.target=DiceStatsTest
+comment0.text=\n The test class DiceStatsTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testInitialStateIsZero()
+comment2.target=void testValidRollsRecorded()
+comment3.target=void testInvalidFaceValuesIgnored()
+numComments=4

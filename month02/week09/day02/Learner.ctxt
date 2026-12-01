@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 01 16:52:45 ULAT 2026
+comment0.target=Learner
+comment0.text=\n Write a description of class Learner here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=name score
+comment1.target=Learner(java.lang.String, int)
+comment2.target=java.lang.String getName()
+comment3.target=int getScore()
+numComments=4

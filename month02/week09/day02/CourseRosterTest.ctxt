@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 01 17:11:12 ULAT 2026
+comment0.target=CourseRosterTest
+comment0.text=\n The test class CourseRosterTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testFilterAndRemoveFailed()
+comment2.target=void testConsecutiveFailedLearnersRemoved()
+numComments=3

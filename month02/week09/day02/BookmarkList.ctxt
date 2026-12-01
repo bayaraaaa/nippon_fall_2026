@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Dec 01 15:54:32 ULAT 2026
+comment0.target=BookmarkList
+comment0.text=\n Write a description of class BookmarkList here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.target=BookmarkList()
+comment2.params=url
+comment2.target=void addUrl(java.lang.String)
+comment3.params=index
+comment3.target=java.lang.String getUrl(int)
+comment4.target=int getCount()
+numComments=5
