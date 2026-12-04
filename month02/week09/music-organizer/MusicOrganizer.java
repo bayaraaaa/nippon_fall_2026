@@ -27,7 +27,10 @@ public class MusicOrganizer {
      * TODO: index буруу (0-ээс бага, эсвэл дууны тоотой тэнцүү ба их) бол null буцаа.
      */
     public Song getSong(int index) {
-        return songs.get(index);
+        if (index >= 0 && index < songs.size()) {
+            return songs.get(index);
+        }
+        return null;
     }
 
     /** Бүх дууг дугаартай нь хэвлэнэ. */
@@ -44,7 +47,11 @@ public class MusicOrganizer {
      * TODO: давталтаар дуу бүрийн секундийг нэм.
      */
     public int getTotalSeconds() {
-        return 0;
+        int total = 0;
+        for (int i = 0; i < songs.size(); i++) {
+            total = total + (getSong(i).getSeconds());
+        }
+        return total;
     }
 
     /**
@@ -52,6 +59,12 @@ public class MusicOrganizer {
      * TODO: давталтаар тоол; текстийг equals-ээр харьцуул.
      */
     public int countByArtist(String artist) {
-        return 0;
+        int count = 0;
+        for (int i = 0; i < songs.size(); i++) {
+            if (getSong(i).getArtist().equals(artist)){
+               count++; 
+            }
+        }
+        return count;
     }
 }
