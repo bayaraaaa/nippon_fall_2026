@@ -34,9 +34,9 @@ public class Catalog {
      * TODO 
      */
     public Book findBook(String title) {
-        for (int i = 0; i < books.size(); i++){
-            if (getBook(i).getTitle().equals(title)){
-                return getBook(i);
+        for (Book book : books){
+            if (book.getTitle().equals(title)){
+                return book;
             }
         }
         return null;
@@ -48,9 +48,9 @@ public class Catalog {
      */
     public ArrayList<Book> getBooksByAuthor(String author) {
         ArrayList<Book> found  = new ArrayList<>();
-        for (int i = 0; i < books.size(); i++){
-            if (getBook(i).getAuthor().equals(author)){
-                found.add(getBook(i));
+        for (Book book : books){
+            if (book.getAuthor().equals(author)){
+                found.add(book);
             }
         }
         return new ArrayList<>(found);
@@ -78,7 +78,7 @@ public class Catalog {
      */
     public int removeAllByAuthor(String author) {
         int count = 0;
-        for (int i = 0; i < books.size(); i++){
+        for (int i = books.size() - 1; i >= 0; i--){
             if (getBook(i).getAuthor().equals(author)){
                 books.remove(i);
                 count++;
