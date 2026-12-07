@@ -57,4 +57,29 @@ public class LibraryServiceTest {
         LibraryService empty = new LibraryService(new BookRepository());
         assertEquals(0, empty.countAvailable());
     }
+    
+    @Test
+    public void countBorrowedAndEmpty() {
+        assertEquals(0, service.countBorrowed());
+        assertTrue(service.borrow("Цагаан сар"));
+        assertEquals(1, service.countBorrowed());
+    }
+    
+    @Test
+    public void IsAvalableAndBorrow() {
+        assertTrue(service.isAvailable("Хөх морь"));
+        assertTrue(service.borrow("Хөх морь"));
+        assertFalse(service.isAvailable("Хөх морь"));
+        assertFalse(service.isAvailable("Говийн зам"));
+    }
+    
+    @Test
+    public void ReturnAllAndCountBorrowed() {
+        assertTrue(service.borrow("Цагаан сар"));
+        assertTrue(service.borrow("Хөх морь"));
+        assertEquals(2, service.returnAll());
+        assertEquals(2, service.countAvailable());
+        assertEquals(0, service.returnAll());
+    }
+    
 }

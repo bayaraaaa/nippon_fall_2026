@@ -36,6 +36,14 @@ public class LibraryService {
         return true;
     }
 
+    public boolean isAvailable(String title){
+        for (Book book : repository.findAll()) {
+            if (book.getTitle().equals(title) && !book.isBorrowed()) {
+                return true;
+            }
+        }
+        return false;
+    }
     /**
      * Зээлээгүй (байгаа) номын тоо.
      * TODO
@@ -45,6 +53,27 @@ public class LibraryService {
         for (Book book : repository.findAll()) {
             if (!book.isBorrowed()) {
                 count = count + 1;
+            }
+        }
+        return count;
+    }
+    
+    public int countBorrowed(){
+        int count = 0;
+        for (Book book : repository.findAll()) {
+            if (book.isBorrowed()) {
+                count = count + 1;
+            }
+        }
+        return count;
+    }
+    
+    public int returnAll(){
+        int count = 0;
+        for (Book book : repository.findAll()) {
+            if (book.isBorrowed()) {
+                count = count + 1;
+                book.setBorrowed(false);
             }
         }
         return count;

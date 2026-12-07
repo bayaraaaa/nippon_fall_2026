@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Room
+comment0.text=\r\n\ Room\ \u2014\ \u0430\u0434\u0430\u043B\ \u044F\u0432\u0434\u043B\u044B\u043D\ \u043D\u044D\u0433\ \u04E9\u0440\u04E9\u04E9\:\ \u0442\u0430\u0439\u043B\u0431\u0430\u0440\ \u0431\u0430\ \u0433\u0430\u0440\u0446\u0443\u0443\u0434.\r\n\ \u0413\u0430\u0440\u0446\ \u0431\u04AF\u0440\:\ \u0447\u0438\u0433\u043B\u044D\u043B\ ("north",\ "east",\ ...)\ \u2192\ \u0445\u04E9\u0440\u0448\ \u04E9\u0440\u04E9\u04E9.\r\n
+comment1.params=roomDescription
+comment1.target=Room(java.lang.String)
+comment1.text=roomDescription\ \u0442\u0430\u0439\u043B\u0431\u0430\u0440\u0442\u0430\u0439,\ \u0433\u0430\u0440\u0446\u0433\u04AF\u0439\ \u04E9\u0440\u04E9\u04E9.
+comment2.params=
+comment2.target=java.lang.String\ getDescription()
+comment2.text=\u04E8\u0440\u04E9\u04E9\u043D\u0438\u0439\ \u0442\u0430\u0439\u043B\u0431\u0430\u0440\ ("\u0430\u043D\u0433\u0438\u0434"\ \u0433\u044D\u0445\ \u043C\u044D\u0442).
+comment3.params=direction\ neighbor
+comment3.target=void\ setExit(java.lang.String,\ Room)
+comment3.text=\r\n\ direction\ \u0437\u04AF\u0433\u0442\ neighbor\ \u04E9\u0440\u04E9\u04E9\ \u0440\u04AF\u04AF\ \u0433\u0430\u0440\u0446\ \u0442\u0430\u0432\u0438\u043D\u0430.\r\n\ TODO\:\ exits-\u0434\ \u0445\u0430\u0434\u0433\u0430\u043B.\r\n
+comment4.params=direction
+comment4.target=Room\ getExit(java.lang.String)
+comment4.text=\r\n\ direction\ \u0437\u04AF\u0433\u0438\u0439\u043D\ \u0445\u04E9\u0440\u0448\ \u04E9\u0440\u04E9\u04E9;\ \u0433\u0430\u0440\u0446\ \u0431\u0430\u0439\u0445\u0433\u04AF\u0439\ \u0431\u043E\u043B\ null.\r\n\ TODO\:\ exits-\u044D\u044D\u0441\ \u0430\u0432.\r\n
+comment5.params=
+comment5.target=java.lang.String\ getExitString()
+comment5.text=\r\n\ "\u0413\u0430\u0440\u0446\:\ north\ east"\ \u2014\ \u0431\u0430\u0439\u0433\u0430\u0430\ \u0433\u0430\u0440\u0446\u0443\u0443\u0434\ north,\ east,\ south,\ west\ \u0434\u0430\u0440\u0430\u0430\u043B\u043B\u0430\u0430\u0440.\r\n\ TODO\:\ \u0447\u0438\u0433\u043B\u044D\u043B\ \u0431\u04AF\u0440\u0442\ containsKey-\u044D\u044D\u0440\ \u0448\u0430\u043B\u0433\u0430.\r\n
+comment6.params=
+comment6.target=java.lang.String\ getLongDescription()
+comment6.text="\u0427\u0438\ \u0430\u043D\u0433\u0438\u0434\ \u0431\u0430\u0439\u043D\u0430."\ \u0431\u0430\ \u0434\u0430\u0440\u0430\u0430\u0433\u0438\u0439\u043D\ \u043C\u04E9\u0440\u04E9\u043D\u0434\ \u0433\u0430\u0440\u0446\u0443\u0443\u0434.
+numComments=7
