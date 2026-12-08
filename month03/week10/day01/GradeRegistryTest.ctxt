@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 08 17:58:22 ULAT 2026
+comment0.target=GradeRegistryTest
+comment0.text=\n The test class GradeRegistryTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testEmptyRegistryAverageIsZero()
+comment2.target=void testCalculateAverageWithMultipleStudetns()
+comment3.target=void testInvalidScoreIgnoredAndOverwriteWorks()
+numComments=4

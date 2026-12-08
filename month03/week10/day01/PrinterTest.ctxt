@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 08 17:12:39 ULAT 2026
+comment0.target=PrinterTest
+comment0.text=\n The test class PrinterTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void oneString()
+comment2.target=void stringAndCount()
+comment3.target=void intGoesToTheNUmberVersion()
+comment4.target=void zaroTimeIsEmpty()
+numComments=5

@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 08 17:46:45 ULAT 2026
+comment0.target=Person
+comment0.text=\n Write a description of class Person here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=name
+comment1.target=Person(java.lang.String)
+comment2.target=java.lang.String getName()
+comment3.target=java.lang.String describe()
+numComments=4
