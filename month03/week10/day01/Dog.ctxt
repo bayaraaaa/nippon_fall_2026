@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 08 17:23:29 ULAT 2026
+comment0.target=Dog
+comment0.text=\n Write a description of class Dog here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=name
+comment1.target=Dog(java.lang.String)
+comment2.target=java.lang.String sound()
+numComments=3

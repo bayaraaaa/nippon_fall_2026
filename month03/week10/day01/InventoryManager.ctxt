@@ -1,0 +1,12 @@
+#BlueJ class context
+#Tue Dec 08 16:21:35 ULAT 2026
+comment0.target=InventoryManager
+comment0.text=\n Write a description of class inventoryManager here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.target=InventoryManager()
+comment2.params=itemName quantity
+comment2.target=void restockItem(java.lang.String, int)
+comment3.params=itemName quantity
+comment3.target=boolean sellItem(java.lang.String, int)
+comment4.params=itemName
+comment4.target=int checkStock(java.lang.String)
+numComments=5

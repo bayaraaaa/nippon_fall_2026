@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 08 16:21:35 ULAT 2026
+comment0.target=InventoryManagerTest
+comment0.text=\n The test class InventoryManagerTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testRestockAccumulatesQuantity()
+comment2.target=void testSellItemSuccess()
+comment3.target=void testSellItemFailsWhenInsufficientStock()
+numComments=4

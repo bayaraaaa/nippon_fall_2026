@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 08 17:55:06 ULAT 2026
+comment0.target=PersonTest
+comment0.text=\n The test class PersonTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void personDescribesItself()
+comment2.target=void StudentExtendsTheDescription()
+comment3.target=void studentInheritsName()
+numComments=4
