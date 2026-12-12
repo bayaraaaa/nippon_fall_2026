@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Parser
+comment0.text=\r\n\ Parser\ \u2014\ \u0442\u043E\u0433\u043B\u043E\u0433\u0447\u0438\u0439\u043D\ \u0431\u0438\u0447\u0441\u044D\u043D\ \u043C\u04E9\u0440\u0438\u0439\u0433\ \u043A\u043E\u043C\u0430\u043D\u0434\ \u0431\u043E\u043B\u0433\u043E\u043D\u043E.\r\n
+comment1.params=line
+comment1.target=Command\ parse(java.lang.String)
+comment1.text="go\ east"\ \u2192\ Command("go",\ "east");\ "look"\ \u2192\ Command("look",\ null);\ \u0445\u043E\u043E\u0441\u043E\u043D\ \u043C\u04E9\u0440\ \u2192\ Command(null,\ null).
+numComments=2
