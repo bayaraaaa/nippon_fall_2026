@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Command
+comment0.text=\r\n\ Command\ \u2014\ \u0442\u043E\u0433\u043B\u043E\u0433\u0447\u0438\u0439\u043D\ \u043A\u043E\u043C\u0430\u043D\u0434\u044B\u043D\ \u0445\u043E\u0451\u0440\ \u04AF\u0433\:\ "go\ east"\ \u2192\ "go"\ \u0431\u0430\ "east".\r\n\ \u04AE\u0433\ \u0431\u0430\u0439\u0445\u0433\u04AF\u0439\ \u0431\u043E\u043B\ null.\r\n
+comment1.params=firstWord\ secondWord
+comment1.target=Command(java.lang.String,\ java.lang.String)
+comment1.text=firstWord\ \u0431\u0430\ secondWord-\u043E\u043E\u0441\ \u0442\u043E\u0433\u0442\u043E\u0445\ \u043A\u043E\u043C\u0430\u043D\u0434\ (\u0430\u043B\u044C\ \u0430\u043B\u044C\ \u043D\u044C\ null\ \u0431\u0430\u0439\u0436\ \u0431\u043E\u043B\u043D\u043E).
+comment2.params=firstWord
+comment2.target=Command(java.lang.String)
+comment2.text=\u041D\u044D\u0433\ \u04AF\u0433\u0442\u044D\u0439\ \u043A\u043E\u043C\u0430\u043D\u0434;\ \u0445\u043E\u0451\u0440\ \u0434\u0430\u0445\u044C\ \u04AF\u0433\ \u0431\u0430\u0439\u0445\u0433\u04AF\u0439.
+comment3.params=
+comment3.target=java.lang.String\ getCommandWord()
+comment3.text=\u042D\u0445\u043D\u0438\u0439\ \u04AF\u0433\ ("go",\ "look",\ ...);\ \u0445\u043E\u043E\u0441\u043E\u043D\ \u043C\u04E9\u0440\ \u0431\u043E\u043B\ null.
+comment4.params=
+comment4.target=java.lang.String\ getSecondWord()
+comment4.text=\u0425\u043E\u0451\u0440\ \u0434\u0430\u0445\u044C\ \u04AF\u0433\ ("east",\ "\u043D\u043E\u043C",\ ...);\ \u0431\u0430\u0439\u0445\u0433\u04AF\u0439\ \u0431\u043E\u043B\ null.
+comment5.params=
+comment5.target=boolean\ hasSecondWord()
+comment5.text=\u0425\u043E\u0451\u0440\ \u0434\u0430\u0445\u044C\ \u04AF\u0433\ \u0431\u0430\u0439\u0432\u0430\u043B\ true.
+numComments=6

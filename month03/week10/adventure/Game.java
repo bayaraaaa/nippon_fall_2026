@@ -13,14 +13,20 @@ public class Game {
         Room lab = new Room("компьютерын лабораторид");
         Room library = new Room("номын санд");
         Room cafe = new Room("цайны газарт");
+        Room restroom = new Room("00-өрөөнд");
 
         outside.setExit("east", lobby);
+        outside.setExit("north", restroom);
         lobby.setExit("west", outside);
         lobby.setExit("north", classroom);
         lobby.setExit("east", lab);
         lobby.setExit("south", cafe);
         classroom.setExit("south", lobby);
         classroom.setExit("east", library);
+        
+        classroom.setExit("west", restroom);
+        restroom.setExit("east", classroom);
+        restroom.setExit("south", outside);
         lab.setExit("west", lobby);
         library.setExit("west", classroom);
         cafe.setExit("north", lobby);
@@ -38,12 +44,16 @@ public class Game {
      * үгүй бол "Тэр зүгт гарц алга!" буцаана.
      * TODO: currentRoom.getExit-ээр хөрш өрөөг ав.
      */
+    
+
     public String goRoom(String direction) {
         Room nextRoom = currentRoom.getExit(direction);
         if (nextRoom == null) {
             return "Тэр зүгт гарц алга!";
         }
-        currentRoom = nextRoom;
-        return currentRoom.getLongDescription();
-    }
+    currentRoom = nextRoom;
+
+    return currentRoom.getLongDescription();
+}
+
 }

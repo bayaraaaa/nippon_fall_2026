@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=RoomTest
+comment0.text=\r\n\ Room-\u0438\u0439\u043D\ \u0442\u0435\u0441\u0442.\r\n
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ exitLeadsToNeighbour()
+comment3.params=
+comment3.target=void\ unknownExitIsNull()
+comment4.params=
+comment4.target=void\ setExitReplacesTheOldOne()
+comment5.params=
+comment5.target=void\ noExitsString()
+comment6.params=
+comment6.target=void\ exitStringListsExitsInOrder()
+comment7.params=
+comment7.target=void\ removeItemTakesItOut()
+comment8.params=
+comment8.target=void\ removeMissingItemIsNull()
+numComments=9
