@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 15 14:36:09 ULAT 2026
+comment0.target=RandomExercisesTest
+comment1.target=void testCoinFlipper()
+comment2.target=void testMultiDiceBounds()
+comment3.target=void testPinGenerator()
+comment4.target=void testLootBox()
+comment5.target=void testDeckShuffler()
+numComments=6

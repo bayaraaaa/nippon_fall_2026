@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 15:43:52 ULAT 2026
+comment0.target=DeckShufflerTest
+comment1.target=void testNullSourceArray()
+comment2.target=void testShufflePreservesAllElementsWithoutDuplicates()
+comment3.target=void testReshuffleResetsDeck()
+numComments=4

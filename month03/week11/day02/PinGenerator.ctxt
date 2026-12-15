@@ -1,0 +1,10 @@
+#BlueJ class context
+#Tue Dec 15 15:48:38 ULAT 2026
+comment0.target=PinGenerator
+comment1.target=PinGenerator()
+comment2.params=length
+comment2.target=java.lang.String createPin(int)
+comment3.params=pin
+comment3.target=boolean wasGenerated(java.lang.String)
+comment4.target=int getTotalGenerated()
+numComments=5

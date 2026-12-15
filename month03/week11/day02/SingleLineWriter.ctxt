@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 17:14:09 ULAT 2026
+comment0.target=SingleLineWriter
+comment0.text=\n Writes a single line of text to a specified file.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=filePath text
+comment1.target=boolean writeRow(java.lang.String, java.lang.String)
+numComments=2

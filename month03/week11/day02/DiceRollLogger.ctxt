@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 17:51:21 ULAT 2026
+comment0.target=DiceRollLogger
+comment1.target=DiceRollLogger()
+comment2.params=filePath rollCount
+comment2.target=boolean logRolls(java.lang.String, int)
+numComments=3

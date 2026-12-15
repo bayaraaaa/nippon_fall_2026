@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 15:59:58 ULAT 2026
+comment0.target=PinGeneratorTest
+comment1.target=void testInvalidLengthReturnsEmpty()
+comment2.target=void testCreatePinLengthAndDigitsOnly()
+comment3.target=void testWasGeneratedUsesEquals()
+numComments=4

@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 15 16:22:11 ULAT 2026
+comment0.target=LootBox
+comment1.target=LootBox()
+comment2.target=java.lang.String openBox()
+comment3.target=int getLegendaryCount()
+comment4.target=int getTotalOpens()
+numComments=5

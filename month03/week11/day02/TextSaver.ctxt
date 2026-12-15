@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 17:34:23 ULAT 2026
+comment0.target=TextSaver
+comment0.text=\n Write a description of class TextSaver here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=filePath contant
+comment1.target=boolean saveText(java.lang.String, java.lang.String)
+numComments=2

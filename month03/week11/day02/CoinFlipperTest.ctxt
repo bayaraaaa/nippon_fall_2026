@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 15:05:29 ULAT 2026
+comment0.target=CoinFlipperTest
+comment1.target=void testInitialCountsAreZero()
+comment2.target=void testFlipUpdatesCountsAndReturnsValidText()
+comment3.target=void testResetClearsCounters()
+numComments=4

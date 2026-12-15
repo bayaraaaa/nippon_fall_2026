@@ -1,0 +1,9 @@
+#BlueJ class context
+#Tue Dec 15 14:44:18 ULAT 2026
+comment0.target=CoinFlipper
+comment1.target=CoinFlipper()
+comment2.target=java.lang.String flip()
+comment3.target=int getHeadsCount()
+comment4.target=int getTailsCount()
+comment5.target=void reset()
+numComments=6
