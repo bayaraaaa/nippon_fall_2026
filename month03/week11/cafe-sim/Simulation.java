@@ -52,7 +52,16 @@ public class Simulation {
      * TODO: random.nextInt(4)-оор төрлийг сонго.
      */
     public Customer randomCustomer(String name) {
-        return new Customer(name);
+        int type = random.nextInt(4);
+        if (type == 0){
+            return new Customer(name);
+        } else if (type == 1){
+            return new TeaCustomer(name);
+        } else if (type == 2){
+            return new CoffeeCustomer(name);
+        } else {
+            return new LunchCustomer(name);
+        }
     }
 
     /**
@@ -60,6 +69,19 @@ public class Simulation {
      * TODO: current, minutesLeft-ээр нэг минут ажилла.
      */
     public void serveOneMinute() {
+        if (current == null) {
+            current = cafe.serveNext();
+            if (current == null){
+                return;
+            }
+            minutesLeft = current.getServiceMinutes();
+        } 
+        
+        minutesLeft = minutesLeft - 1;
+        if (minutesLeft == 0){
+            served = served + 1;
+            current = null;
+        }
     }
 
     /**
@@ -67,6 +89,15 @@ public class Simulation {
      * TODO: random.nextInt(100) < arrivalChance бол хүн ирнэ; longestLine; serveOneMinute; minute.
      */
     public void step() {
+        if (random.nextInt(100) < arrivalChance){
+            arrived = arrived + 1;
+            cafe.join(randomCustomer("Үйлчлүүлэгч " + arrived));
+        }
+        if (cafe.getLineLength() > longestLine){
+            longestLine = cafe.getLineLength();
+        }
+        serveOneMinute();
+        minute = minute + 1;
     }
 
     /**
@@ -74,5 +105,8 @@ public class Simulation {
      * TODO: minutes удаа step.
      */
     public void run(int minutes) {
+        for (int i = 0; i < minutes; i++){
+            step();
+        }
     }
 }
