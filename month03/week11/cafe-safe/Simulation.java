@@ -123,4 +123,28 @@ public class Simulation {
             return "Алдаа: " + e.getMessage();
         }
     }
+    
+    /** run(minutes) хийж чадвал "OK", үгүй бол "Алдаа: " ба мессеж. */
+    public String tryRun(int minutes) {
+        try {
+            run(minutes);
+            return "OK";
+        } catch (Exception e) {
+            return "Алдаа: " + e.getMessage();
+        }
+    }
+    
+    public static int countValidChances(int[] chances) {
+        if (chances == null) {
+            return 0;
+        }
+        
+        int count = 0;
+        for (int chance : chances) {
+            if (chance >= 0 && chance <= 100) {
+                count++;
+            }
+        }
+        return count;
+    }
 }

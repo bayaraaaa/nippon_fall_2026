@@ -30,4 +30,11 @@ public class Customer {
     public String describe() {
         return name + " — " + getServiceMinutes() + " мин";
     }
+    
+    public void rename(String newName) {
+        if (newName == null || newName.isBlank()) {
+            throw new IllegalArgumentException("Шинэ нэр null эсвэл хоосон байж болохгүй.");
+        }
+        this.name = newName;
+    }
 }
