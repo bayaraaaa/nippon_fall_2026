@@ -95,6 +95,7 @@ public class Simulation {
             longestLine = cafe.getLineLength();
         }
         serveOneMinute();
+        waitingMinutes = waitingMinutes + cafe.getLineLength();
         minute = minute + 1;
     }
 
@@ -113,7 +114,10 @@ public class Simulation {
      * TODO: waitingMinutes / served; served 0 бол 0 (0-д хуваахгүй).
      */
     public int averageWait() {
-        return 0;
+        if (served == 0) {
+            return 0;
+        }
+        return waitingMinutes / served;
     }
 
     /**
@@ -121,7 +125,8 @@ public class Simulation {
      * TODO: дээрх хэлбэрээр, " · "-ээр холбо.
      */
     public String report() {
-        return "";
+        return "Минут: " + minute + " · Ирсэн: " + arrived + " · Үйлчилсэн: " + served
+            + " · Хамгийн урт: " + longestLine + " · Дундаж хүлээлт: " + averageWait();
     }
 
     /** Цайны газрыг хааж, үлдсэн бүх хүнд үйлчилж дуустал алхана; хэдэн минут болсныг өгнө. */

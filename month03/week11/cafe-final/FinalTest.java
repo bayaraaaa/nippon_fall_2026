@@ -44,4 +44,12 @@ public class FinalTest {
         busy.run(120);
         assertTrue(busy.averageWait() > 10);
     }
+    
+    @Test
+    public void averageWaitWithNobodyServedIsZero() {
+        Simulation sim = new Simulation(42, 0);
+        sim.getCafe().join(new LunchCustomer("Тэмүүлэн"));
+        sim.run(2);
+        assertEquals(0, sim.averageWait());
+    }
 }
