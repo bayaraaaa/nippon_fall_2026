@@ -6,21 +6,67 @@
 </head>
 <body>
     <header>
-        <h1>Номын сан</h1>
+        <h1>Номын сан - өөрчлөлт</h1>
         <p>PostgreSQL-ийн <strong>library</strong> өгөгдлийн сангаас: 4 зохиолч, 10 ном.</p>
     </header>
     <main>
         <section id="authors">
             <h2>Зохиолчид</h2>
             <!-- TODO 1: SELECT name FROM author ORDER BY name; — нэр бүр нэг <li> -->
+                <!--    name  |
+                        ------+
+                        Болд  |
+                        Ганбат|
+                        Номин |
+                        Сараа | -->
+                <li>name</li>
+                <li>Болд</li>
+                <li>Ганбат</li>
+                <li>Номин</li>
+                <li>Сараа</li>
             <ul>
             </ul>
         </section>
         <section id="books">
             <h2>2010 оноос өмнөх номууд</h2>
             <!-- TODO 2: SELECT title, year FROM book WHERE year < 2010 ORDER BY year;
+                    title       |year|
+                    ------------+----+
+                    Хөх тэнгэр  |1987|
+                    Говийн шөнө |1995|
+                    Цагаан сар  |1998|
+                    Цагаан шувуу|2001|
+                    Хөх морь    |2005|
                  thead: Нэр, Он гэсэн хоёр th; tbody: мөр бүр нэг tr, нүд бүр td -->
             <table>
+                <thead>
+                    <tr>
+                        <th>Нэр</th>
+                        <th>Он</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Хөх тэнгэр</td>
+                        <td>1987</td>
+                    </tr>
+                    <tr>
+                        <td>Говийн шөнө</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>Цагаан сар</td>
+                        <td>1998</td>
+                    </tr>
+                    <tr>
+                        <td>Цагаан шувуу</td>
+                        <td>2001</td>
+                    </tr>
+                    <tr>
+                        <td>Хөх морь</td>
+                        <td>2005</td>
+                    </tr>
+                </tbody>
             </table>
         </section>
     </main>
