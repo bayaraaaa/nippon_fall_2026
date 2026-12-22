@@ -16,6 +16,14 @@ CREATE TABLE author (
 --   borrowed  BOOLEAN, хоосон байж болохгүй, анхдагч утга FALSE
 --   author_id INTEGER, хоосон байж болохгүй, author(id)-г заана
 
+CREATE TABLE book (
+    id   SERIAL PRIMARY KEY,
+    title VARCHAR(100) NOT NULL,
+    year INTEGER,
+    borrowed BOOLEAN DEFAULT FALSE,
+    author_id INTEGER REFERENCES author(id)
+);
+
 INSERT INTO author (name) VALUES ('Ганбат'), ('Сараа');
 
 -- TODO 2: гурван ном нэм
