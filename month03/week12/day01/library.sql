@@ -15,6 +15,14 @@ CREATE TABLE author (
 --   year      INTEGER
 --   borrowed  BOOLEAN, хоосон байж болохгүй, анхдагч утга FALSE
 --   author_id INTEGER, хоосон байж болохгүй, author(id)-г заана
+CREATE TABLE book (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(200) NOT NULL,
+    year INTEGER,
+    borrowed BOOLEAN NOT NULL DEFAULT FALSE,
+    
+     INTEGER NOT NULL REFERENCES author(id)
+);
 
 CREATE TABLE book (
     id   SERIAL PRIMARY KEY,
@@ -40,12 +48,5 @@ INSERT INTO author (name) values ('Номин');
 
 -- TODO 2: гурван ном нэм
 --   «Цагаан сар» (Ганбат, 1998), «Хөх морь» (Сараа, 2005), «Говийн зам» (Ганбат, 2012)
-
-INSERT INTO book (title, "year", author_id)
-VALUES 
-('Цагаан сар', 1998, 1),
-('Хөх морь', 2005, 2),
-('Говийн зам', 2012, 1);
-SELECT * FROM book;
 
 SELECT * FROM author;
